@@ -104,3 +104,12 @@ a:focus-visible, .button:focus-visible { outline: 3px solid var(--blue); outline
   .site-nav { gap: 16px; }
   .contact-list strong { display: block; min-width: 0; }
 }
+
+/* site theme */
+:root { --navy: #3a0d0d; --navy-soft: #3a0d0d; --blue: #ff5a4e; }
+.site-footer { background: color-mix(in srgb, #3a0d0d 80%, #000); }
+.steps .num, .founders .role { color: #3a0d0d; opacity: .8; }
+.eyebrow { text-transform: uppercase; letter-spacing: .12em; font-size: 13px; color: #ff5a4e; margin-bottom: 10px; }
+.why { list-style: none; padding: 0; margin: 0 0 28px; display: grid; gap: 10px; }
+.why li { padding-left: 26px; position: relative; }
+.why li::before { content: ""; position: absolute; left: 0; top: .55em; width: 12px; height: 12px; border-radius: 3px; background: #ff5a4e; }
